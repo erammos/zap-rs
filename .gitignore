@@ -1,0 +1,16 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# Snapcraft / LXD / Multipass
+*.snap
+parts/
+stage/
+prime/
+snap/.snapcraft/
+
+# IDEs
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,25 @@
+name: zap-rs
+base: core22 # Bases it on Ubuntu 22.04
+version: "0.1"
+summary: A high-performance Rust process killer.
+description: |
+  zap-rs is a TUI process manager designed for zero-latency interaction.
+
+grade: devel
+confinement: strict
+
+apps:
+  zap-rs:
+    command: bin/zap-rs
+    plugs:
+      - system-observe
+      - process-control
+      - home
+
+parts:
+  zap-rs:
+    plugin: rust
+    source: .
+    build-packages:
+      - cargo
+      - rustc
