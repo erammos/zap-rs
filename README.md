@@ -14,5 +14,4 @@ snapcraft pack
 sudo snap install --dangerous zap-rs_*.snap
 
 # Required permissions
-sudo snap connect zap-rs:system-observe
 sudo snap connect zap-rs:process-control

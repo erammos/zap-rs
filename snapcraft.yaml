@@ -12,14 +12,9 @@ apps:
   zap-rs:
     command: bin/zap-rs
     plugs:
-      - system-observe
       - process-control
-      - home
 
 parts:
   zap-rs:
     plugin: rust
     source: .
-    build-packages:
-      - cargo
-      - rustc
